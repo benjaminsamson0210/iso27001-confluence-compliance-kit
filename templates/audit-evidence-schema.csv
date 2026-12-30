@@ -1,0 +1,4 @@
+record_type,space_key,page_id,page_title,page_version,status,actor_account_id,actor_display_name,timestamp_utc,expiry_date_utc,notes
+APPROVAL,ISMS,104821,Information Security Policy,4,APPROVED,70121:example-ciso,Alex Morgan (CISO),2026-12-01T14:22:10Z,2027-12-01T14:22:10Z,Annual ISO 27001 review complete
+READ_CONFIRMATION,ISMS,104821,Information Security Policy,4,CONFIRMED,70121:example-eng1,Sam Patel,2026-12-02T09:15:44Z,,Bulk campaign: iso-27001 Q4
+READ_CONFIRMATION,ISMS,104821,Information Security Policy,4,PENDING,70121:example-eng2,Taylor Kim,,2026-12-16T00:00:00Z,Automated reminder sent
